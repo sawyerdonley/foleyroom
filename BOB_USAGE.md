@@ -1,3 +1,5 @@
+> Historical development log. The model names, test counts, and validation status below describe earlier Bob sessions. See [the verified evidence](docs/BOB-EVIDENCE.md) and [QA](docs/QA.md) for the release.
+
 # BOB_USAGE.md — IBM Bob Development Contributions
 
 This document describes how IBM Bob (AI coding assistant) was used to build FoleyRoom during the IBM AI Builders Challenge.

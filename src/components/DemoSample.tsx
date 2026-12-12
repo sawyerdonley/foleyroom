@@ -58,7 +58,7 @@ export function DemoSample({ onLoaded }: { onLoaded: () => void }) {
       <button className="btn btn-primary" disabled={loading} onClick={loadSample}>
         {loading ? 'Loading sample…' : 'Load submission sample'}
       </button>
-      <p>Post-submission sample loader. Replays the submitted cues and excerpts of the human-recorded mix. No live AI or microphone access is needed.</p>
+      <p>Supplementary replay using saved cues and excerpts from the original human-recorded soundtrack. No live AI inference, sign-in, or microphone access is needed to play the sample.</p>
       {error && <p role="alert">{error}</p>}
     </section>
   )

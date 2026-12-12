@@ -4,9 +4,13 @@
 
 A Foley workstation for independent filmmakers and students. Gemini suggests plausible sound-producing actions from sampled frames and describes practical ways to record them. The creator performs the sounds, accepts or replaces takes, corrects cue timing, and exports their own soundtrack.
 
+[**Open the supplementary replay**](https://sawyerdonley.github.io/foleyroom/) · [One-page technical brief](https://sawyerdonley.github.io/foleyroom/technical-brief.pdf)
+
+The replay uses saved cues and excerpts from the original human-recorded soundtrack. Load the sample to compare silent and mixed playback, move a cue, or export WAV and JSON. It runs without a sign-in or live AI inference.
+
 ![FoleyRoom cue inspector as shown in the submitted video](docs/submitted-ui.png)
 
-[Original submission video](https://www.youtube.com/watch?v=hiHIIgIjYdg) · [Competition entry](https://aibuilderschallenge-na-platform.bemyapp.com/#/projects/6b1c4e8c71f5a4d68c46fd1e) · [Try the local replay](docs/DEPLOY.md)
+[Original submission video](https://www.youtube.com/watch?v=hiHIIgIjYdg) · [Competition entry](https://aibuilderschallenge-na-platform.bemyapp.com/#/projects/6b1c4e8c71f5a4d68c46fd1e)
 
 ## What the evidence shows
 
@@ -18,7 +22,7 @@ A Foley workstation for independent filmmakers and students. Gemini suggests pla
 | Audio | Browser impulse landed at the predicted 17,640th sample, then at 26,460 after moving the cue. Archived +50 ms trim shifts placement instead of cutting source. |
 | QA | 37 archived automated tests, TypeScript and build passed. Original submitted export measured 20.898 s, mono PCM at 44.1 kHz. |
 
-The original is a small pilot: two positive scenes and one covered-lens control. Read the [methodology and raw outputs](benchmark/README.md). The [development report](benchmark/results/baseline-demo-dev.json) and [evaluation report](benchmark/results/baseline-evaluation.json) keep responses and timestamps. The [24-frame experiment](benchmark/results/experiment-24-frame.json) was kept separate. It matched no required evaluation occurrences within ±1 s and did not replace the archived detector.
+This pilot used two positive scenes and one covered-lens control. Counts include repeated requests for the same scenes and do not establish general detection accuracy. Read the [methodology and raw outputs](benchmark/README.md). The [development report](benchmark/results/baseline-demo-dev.json) and [evaluation report](benchmark/results/baseline-evaluation.json) keep responses and timestamps. The [24-frame experiment](benchmark/DIAGNOSIS.md) failed to improve the pilot. It matched no required events on the separate spoon clip within ±1 s. The archived detector remains in use for the live local workflow.
 
 ## Architecture
 
@@ -45,4 +49,4 @@ The browser owns files, recording, cue adjustment, and mixing. Gemini receives f
 
 ## Authorship and versions
 
-[IBM Bob development evidence](docs/BOB-EVIDENCE.md) documents actual tool activity. Bob was the primary development assistant, while Gemini supplies runtime cue suggestions. [Provenance](docs/PROVENANCE.md) explains why the post-deadline tag `submission-2026-12-11` (`93ee167`) is the best-supported source snapshot rather than a proven byte-for-byte match. [QA and limitations](docs/QA.md) documents the replay, benchmark boundary, known trim defect and hosting decisions. [Earlier Bob usage log](BOB_USAGE.md).
+[IBM Bob development evidence](docs/BOB-EVIDENCE.md) documents actual tool activity. Bob was the primary development assistant, while Gemini supplies runtime cue suggestions. [Provenance](docs/PROVENANCE.md) explains why the post-deadline tag `submission-2026-12-11` (`93ee167`) is the best-supported source snapshot rather than a proven byte-for-byte match. The public tag `archived-submission-source` points to the sanitized copy. [QA and limitations](docs/QA.md) documents the replay, benchmark boundary, known trim defect and hosting decisions. [Earlier Bob usage log](BOB_USAGE.md).
