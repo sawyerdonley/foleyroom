@@ -39,7 +39,7 @@ The browser owns files, recording, cue adjustment, and mixing. Gemini receives f
 
 ## Run
 
-**No-key replay:** build and serve `dist/` at `/?demo=1`. See the [deployment instructions](docs/DEPLOY.md). It reuses the editor and mixer with labeled saved cues and excerpts of the original human-recorded soundtrack. This loader was added after submission.
+**No-key replay:** run `npm run build:replay` and serve `dist-replay/` from any static HTTP directory. See the [deployment instructions](docs/DEPLOY.md). It reuses the editor and mixer with labeled saved cues and excerpts of the original human-recorded soundtrack. This loader was added after submission.
 
 **Live local workflow:** Node 20+, `npm ci`, copy `.env.example` to `.env` and configure the server-side Gemini key, then run `npm run server` and `npm run dev`. Never put a key in a Vite environment variable or a public frontend. Run `npm test`, `npm run typecheck`, `npm run build`, and `node --test benchmark/score-check.mjs` to verify.
 

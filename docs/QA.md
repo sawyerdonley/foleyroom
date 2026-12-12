@@ -17,3 +17,7 @@
 ## Security boundaries
 
 The archived backend has schema validation, cap, retries and timeouts. It has broad CORS and no request or spending limiter. Do not publish it with a paid key. Serve the reviewed static bundle for the judge. No real credentials, environment file, workspace database, raw IBM task transcript or private benchmark footage are included in the release archives. Inspect public media rights and repository license before publishing.
+
+## Pages build smoke test
+
+The dedicated static build was exercised at `/foleyroom/` in the in-app Chromium browser with only a static server on that origin. On the plain route the sample opened, both playback modes advanced the 960 px video, and the seek control reached 20.9 s and returned to 0 s. Both export controls downloaded files. The WAV decoded as 20.900 s, mono 16-bit PCM, 44.1 kHz, with full-scale peaks. The JSON parsed and contained the three recorded cues. There were no browser warnings or errors captured on that run. This is local verification; the signed-out HTTPS check follows deployment.

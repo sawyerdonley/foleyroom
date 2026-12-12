@@ -1,3 +1,4 @@
+import { isReplayMode } from './lib/replayMode'
 import { useState, useCallback, useRef } from 'react'
 import { AppProvider, useApp } from './AppContext'
 import { SyncedPlayer } from './components/SyncedPlayer'
@@ -12,7 +13,7 @@ import './App.css'
 
 function Workspace() {
   const { state, dispatch, provider } = useApp()
-  const showSample = new URLSearchParams(window.location.search).get('demo') === '1'
+  const showSample = isReplayMode()
   const [sampleLoaded, setSampleLoaded] = useState(false)
   const [selectedCueId, setSelectedCueId] = useState<string | null>(null)
   const fileInputRef = useRef<HTMLInputElement>(null)

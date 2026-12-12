@@ -20,3 +20,5 @@ Thumbs.db
 *.tsbuildinfo
 
 /node_modules
+
+/dist-replay/

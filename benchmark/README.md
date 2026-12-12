@@ -31,3 +31,5 @@ For the experimental replay, apply the archived Claude patch with `gzip -dc benc
 ## Expand the held-out set
 
 Record two different scenes per action type, with a locked camera and reference audio. Use 8–20 s clips, leave 1–2 s of quiet before and after, and avoid speech or music. Capture a mug set-down, three distinct footsteps, paper tear, a single coin drop, a door latch, and a box opening. For overlap, have a second person crumple paper while a coin lands. For a brief event between samples, tap a mug once, then return everything to the original positions before the next 1–2 s interval. For negatives, shoot a real motionless room and a quiet object reposition. Keep original audio for annotation only. Mark each audible onset from its waveform and cross-check the frame. Record class, onset, end, and whether the event should be cued. Keep a complete session or location out of prompt tuning, and freeze the annotations before running it. Use `annotations/stir-evaluation.json` as the file format.
+
+See [24-frame diagnosis](DIAGNOSIS.md) and the [independent filming protocol](FILMING.md).

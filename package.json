@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "build:replay": "tsc -b && vite build --base=./ --mode replay --outDir dist-replay"
   },
   "dependencies": {
     "cors": "^2.8.5",
