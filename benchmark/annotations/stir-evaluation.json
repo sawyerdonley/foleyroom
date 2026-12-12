@@ -1,0 +1,3 @@
+{"id":"spoon-stir","split":"evaluation","asset":"IMG_8949.MOV","provenance":"Separate pre-existing user recording, scored after rules were declared. Manual visual onset: liquid first clearly swirls between 2.075 and 2.325 s; reference midpoint 2.20 s. Continuous spoon-and-mug action is one event. Same tabletop domain as development clip.",
+"vocabulary":{"stir":["stir","swirl","whisk","spoon.{0,25}(cup|mug|ceramic|clink)","(cup|mug|ceramic).{0,25}(spoon|clink)"]},
+"events":[{"id":"stir-onset","class":"stir","onset":2.2,"required":true}]}

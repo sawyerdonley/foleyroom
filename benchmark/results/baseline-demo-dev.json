@@ -1,0 +1,570 @@
+{
+  "version": "93ee167",
+  "capturedAt": "2026-12-12T16:33:49.959Z",
+  "health": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "geminiConfigured": true,
+    "watsonxConfigured": false
+  },
+  "materials": [
+    "newspaper",
+    "paper bag",
+    "book",
+    "shoes",
+    "gravel",
+    "rice",
+    "keys",
+    "coins",
+    "plastic bag",
+    "cardboard",
+    "rubber band",
+    "glass",
+    "coffee mug",
+    "pen",
+    "scissors",
+    "fabric",
+    "wood block"
+  ],
+  "samples": [
+    {
+      "annotation": {
+        "id": "tabletop-demo",
+        "split": "dev",
+        "asset": "08_Original_Video.mov.MOV",
+        "provenance": "Archived manual audio/on-screen annotation inherited from Claude's December 11 evaluation. Related to the submitted video, so development only.",
+        "vocabulary": {
+          "mug": [
+            "mug",
+            "\\bcup\\b",
+            "ceramic"
+          ],
+          "paper": [
+            "paper",
+            "crumpl",
+            "rustl"
+          ],
+          "coins": [
+            "coin",
+            "metallic",
+            "change clink"
+          ]
+        },
+        "events": [
+          {
+            "id": "mug-contact",
+            "class": "mug",
+            "onset": 3.67,
+            "required": true
+          },
+          {
+            "id": "mug-reposition",
+            "class": "mug",
+            "onset": 5.85,
+            "required": false
+          },
+          {
+            "id": "paper-crumple",
+            "class": "paper",
+            "onset": 8.9,
+            "required": true
+          },
+          {
+            "id": "coin-drop",
+            "class": "coins",
+            "onset": 15.3,
+            "required": true
+          }
+        ]
+      },
+      "mediaSha256": "468f4ec6cf0a28f97d0bceb10bdc7e7fd26428941dc9227e077942e40e881f6d",
+      "duration": 20.9,
+      "frameTimes": [
+        0,
+        1.895,
+        3.791,
+        5.686,
+        7.582,
+        9.477,
+        11.373,
+        13.268,
+        15.164,
+        17.059,
+        18.955,
+        20.85
+      ],
+      "frameHashes": [
+        "a9799b0e6de5529e3b83c52da3a9b897bc30ef400709c2da8a4ed8f3a4e5a215",
+        "2d99f688844836cf65a70c1951aab63dd89ee07612185a8e937311e431abbf25",
+        "71244c946ddb06e2790f1ce969f94faecc24e7c45f525e4823aada226d87adb3",
+        "1eb0afe7fd1cbb1f715b9f337c232e9a906cba606db792f965a408d4b26c9530",
+        "a22dc783f54008d0025755b5fe38aa0b7d74b77d9a8661e566121a03ef8b8e09",
+        "3213ba450cbc04ecfd70a59060fa895bc00955deb7edcca1558ebe31087cc8b0",
+        "36a296ca085ad603f313a9fdfb4d4230ecc9cf213c231f5e7b304673703dddee",
+        "5d14814c93c2bdae991eb0ec4c4c27500e5d3d4802760846bc6b160354b1397f",
+        "c244a919192dce412459cd3406b543eaf6931840bfc31b2f63c2ce6f51d71b33",
+        "f72da1aa3da5251c04c22f623a1ed3cb1d6c60344dcd10dfd83cf8393354e834",
+        "90790741439b59c06cac6aa30155857d38ba64b118e3c16b761726f91bfdc2a3",
+        "143d46991dbd1f84717fce017e5dcafb5f6110fca80744047df3fa7a492d2a38"
+      ],
+      "requestBytes": 327540
+    }
+  ],
+  "runs": [
+    {
+      "clip": "tabletop-demo",
+      "split": "dev",
+      "run": 1,
+      "status": 200,
+      "response": {
+        "cues": [
+          {
+            "id": "cue-1",
+            "timestamp": 9.477,
+            "duration": 1.5,
+            "description": "paper crumpling sound",
+            "materials": [
+              "newspaper"
+            ],
+            "instructions": "Hold a sheet of newspaper 20 cm from your phone mic, crumple it firmly in your hand, and squeeze it tightly.",
+            "rationale": "Between frame-3 at 5.686s and frame-5 at 9.477s, the hand visibly crushes the flat notebook paper into a wad on the table.",
+            "evidenceFrameIds": [
+              "frame-3",
+              "frame-5"
+            ],
+            "category": "effect"
+          },
+          {
+            "id": "cue-2",
+            "timestamp": 17.059,
+            "duration": 2,
+            "description": "coins clinking together",
+            "materials": [
+              "coins"
+            ],
+            "instructions": "Drop a handful of coins onto a hard wooden table surface from 15 cm away, with your phone mic positioned 20 cm from the landing spot.",
+            "rationale": "Between frame-8 at 15.164s and frame-9 at 17.059s, a pile of coins is dumped onto the table surface.",
+            "evidenceFrameIds": [
+              "frame-8",
+              "frame-9"
+            ],
+            "category": "impact"
+          }
+        ],
+        "videoContext": "A person handles a coffee mug, crumples paper, and pours out coins on a wooden table.",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 2,
+            "duplicates": 0,
+            "matches": [
+              {
+                "event": "paper-crumple",
+                "cue": 0,
+                "error": 0.577
+              }
+            ],
+            "falsePositives": [
+              {
+                "index": 1,
+                "description": "coins clinking together",
+                "time": 17.059,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "coin-drop"
+            ]
+          },
+          "0.25": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "paper crumpling sound",
+                "time": 9.477,
+                "class": "paper"
+              },
+              {
+                "index": 1,
+                "description": "coins clinking together",
+                "time": 17.059,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "paper-crumple",
+              "coin-drop"
+            ]
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "paper crumpling sound",
+                "time": 9.477,
+                "class": "paper"
+              },
+              {
+                "index": 1,
+                "description": "coins clinking together",
+                "time": 17.059,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "paper-crumple",
+              "coin-drop"
+            ]
+          }
+        },
+        "timestampErrors": [
+          0.577,
+          1.759
+        ]
+      },
+      "latencyMs": 2968
+    },
+    {
+      "clip": "tabletop-demo",
+      "split": "dev",
+      "run": 2,
+      "status": 200,
+      "response": {
+        "cues": [
+          {
+            "id": "cue-1",
+            "timestamp": 9.477,
+            "duration": 1.5,
+            "description": "Crumple paper in hand",
+            "materials": [
+              "newspaper"
+            ],
+            "instructions": "Take a sheet of newspaper and firmly crush it inside your fist about 20 cm from your phone's built-in mic.",
+            "rationale": "Between frame-3 at 5.686s and frame-5 at 9.477s, the hand actively crumples the notebook paper.",
+            "evidenceFrameIds": [
+              "frame-3",
+              "frame-5"
+            ],
+            "category": "effect"
+          },
+          {
+            "id": "cue-2",
+            "timestamp": 17.059,
+            "duration": 2.5,
+            "description": "Pour and slide coins on table",
+            "materials": [
+              "coins"
+            ],
+            "instructions": "Dump a small pile of coins onto a wooden table roughly 20 cm away from your phone mic.",
+            "rationale": "In frame-9 at 17.059s, the hand is actively depositing a large group of coins onto the wooden surface.",
+            "evidenceFrameIds": [
+              "frame-8",
+              "frame-9"
+            ],
+            "category": "impact"
+          }
+        ],
+        "videoContext": "A person interacts with items on a wooden tabletop, including crumpling paper and spilling coins.",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 2,
+            "duplicates": 0,
+            "matches": [
+              {
+                "event": "paper-crumple",
+                "cue": 0,
+                "error": 0.577
+              }
+            ],
+            "falsePositives": [
+              {
+                "index": 1,
+                "description": "Pour and slide coins on table",
+                "time": 17.059,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "coin-drop"
+            ]
+          },
+          "0.25": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "Crumple paper in hand",
+                "time": 9.477,
+                "class": "paper"
+              },
+              {
+                "index": 1,
+                "description": "Pour and slide coins on table",
+                "time": 17.059,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "paper-crumple",
+              "coin-drop"
+            ]
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "Crumple paper in hand",
+                "time": 9.477,
+                "class": "paper"
+              },
+              {
+                "index": 1,
+                "description": "Pour and slide coins on table",
+                "time": 17.059,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "paper-crumple",
+              "coin-drop"
+            ]
+          }
+        },
+        "timestampErrors": [
+          0.577,
+          1.759
+        ]
+      },
+      "latencyMs": 1823
+    },
+    {
+      "clip": "tabletop-demo",
+      "split": "dev",
+      "run": 3,
+      "status": 200,
+      "response": {
+        "cues": [
+          {
+            "id": "cue-1",
+            "timestamp": 9.477,
+            "duration": 1,
+            "description": "Crumpling piece of paper",
+            "materials": [
+              "newspaper"
+            ],
+            "instructions": "Hold a sheet of paper or newspaper 20 cm from your phone's built-in mic and aggressively crumple it into a tight ball with one hand.",
+            "rationale": "Between frame-3 (5.686s) and frame-5 (9.477s), the person's hand actively crumples the white notebook paper into a crumpled ball.",
+            "evidenceFrameIds": [
+              "frame-3",
+              "frame-5"
+            ],
+            "category": "effect"
+          },
+          {
+            "id": "cue-2",
+            "timestamp": 17.059,
+            "duration": 1.5,
+            "description": "Pouring or dropping coins onto table",
+            "materials": [
+              "coins"
+            ],
+            "instructions": "Hold a handful of coins 20 cm above a wooden table surface right beside your phone's built-in mic and scatter them down onto the wood.",
+            "rationale": "Between frame-8 (15.164s) and frame-9 (17.059s), a collection of scattered coins appears on the table surface as the hand drops them.",
+            "evidenceFrameIds": [
+              "frame-8",
+              "frame-9"
+            ],
+            "category": "impact"
+          }
+        ],
+        "videoContext": "A person handles a coffee mug, crumples paper, and drops a pile of coins onto a wooden table.",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 2,
+            "duplicates": 0,
+            "matches": [
+              {
+                "event": "paper-crumple",
+                "cue": 0,
+                "error": 0.577
+              }
+            ],
+            "falsePositives": [
+              {
+                "index": 1,
+                "description": "Pouring or dropping coins onto table",
+                "time": 17.059,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "coin-drop"
+            ]
+          },
+          "0.25": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "Crumpling piece of paper",
+                "time": 9.477,
+                "class": "paper"
+              },
+              {
+                "index": 1,
+                "description": "Pouring or dropping coins onto table",
+                "time": 17.059,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "paper-crumple",
+              "coin-drop"
+            ]
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "Crumpling piece of paper",
+                "time": 9.477,
+                "class": "paper"
+              },
+              {
+                "index": 1,
+                "description": "Pouring or dropping coins onto table",
+                "time": 17.059,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "paper-crumple",
+              "coin-drop"
+            ]
+          }
+        },
+        "timestampErrors": [
+          0.577,
+          1.759
+        ]
+      },
+      "latencyMs": 2222
+    }
+  ],
+  "summary": {
+    "requests": 3,
+    "successful": 3,
+    "failed": 0,
+    "byTolerance": {
+      "1": {
+        "tp": 3,
+        "fp": 3,
+        "fn": 6,
+        "duplicates": 0,
+        "precision": 0.5,
+        "recall": 0.3333,
+        "f1": 0.4
+      },
+      "0.25": {
+        "tp": 0,
+        "fp": 6,
+        "fn": 9,
+        "duplicates": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "0.5": {
+        "tp": 0,
+        "fp": 6,
+        "fn": 9,
+        "duplicates": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      }
+    },
+    "timingForClassMatchesWithinTwoSeconds": {
+      "count": 6,
+      "mean": 1.168,
+      "median": 1.168,
+      "p90": 1.759,
+      "buckets": [
+        0,
+        0,
+        3,
+        3
+      ]
+    },
+    "latencyMs": {
+      "median": 2222,
+      "p90": 2818.8
+    },
+    "perClip": {
+      "tabletop-demo": {
+        "successfulRuns": 3,
+        "cueCounts": [
+          2,
+          2,
+          2
+        ],
+        "oneSecondHits": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  }
+}

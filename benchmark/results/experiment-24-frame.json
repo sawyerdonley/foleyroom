@@ -1,0 +1,1166 @@
+{
+  "version": "claude-24-frame-uncommitted",
+  "capturedAt": "2026-12-12T16:36:20.223Z",
+  "health": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "geminiConfigured": true,
+    "watsonxConfigured": false
+  },
+  "materials": [
+    "newspaper",
+    "paper bag",
+    "book",
+    "shoes",
+    "gravel",
+    "rice",
+    "keys",
+    "coins",
+    "plastic bag",
+    "cardboard",
+    "rubber band",
+    "glass",
+    "coffee mug",
+    "pen",
+    "scissors",
+    "fabric",
+    "wood block"
+  ],
+  "samples": [
+    {
+      "annotation": {
+        "id": "tabletop-demo",
+        "split": "dev",
+        "asset": "08_Original_Video.mov.MOV",
+        "provenance": "Archived manual audio/on-screen annotation inherited from Claude's December 11 evaluation. Related to the submitted video, so development only.",
+        "vocabulary": {
+          "mug": [
+            "mug",
+            "\\bcup\\b",
+            "ceramic"
+          ],
+          "paper": [
+            "paper",
+            "crumpl",
+            "rustl"
+          ],
+          "coins": [
+            "coin",
+            "metallic",
+            "change clink"
+          ]
+        },
+        "events": [
+          {
+            "id": "mug-contact",
+            "class": "mug",
+            "onset": 3.67,
+            "required": true
+          },
+          {
+            "id": "mug-reposition",
+            "class": "mug",
+            "onset": 5.85,
+            "required": false
+          },
+          {
+            "id": "paper-crumple",
+            "class": "paper",
+            "onset": 8.9,
+            "required": true
+          },
+          {
+            "id": "coin-drop",
+            "class": "coins",
+            "onset": 15.3,
+            "required": true
+          }
+        ]
+      },
+      "mediaSha256": "468f4ec6cf0a28f97d0bceb10bdc7e7fd26428941dc9227e077942e40e881f6d",
+      "duration": 20.9,
+      "frameTimes": [
+        0,
+        0.907,
+        1.813,
+        2.72,
+        3.626,
+        4.533,
+        5.439,
+        6.346,
+        7.252,
+        8.159,
+        9.065,
+        9.972,
+        10.878,
+        11.785,
+        12.691,
+        13.598,
+        14.504,
+        15.411,
+        16.317,
+        17.224,
+        18.13,
+        19.037,
+        19.943,
+        20.85
+      ],
+      "frameHashes": [
+        "a9799b0e6de5529e3b83c52da3a9b897bc30ef400709c2da8a4ed8f3a4e5a215",
+        "0a378136cee9f6f199a9978f0003e5e8c83d64f6d1b6a013ed0e59805f0e49b1",
+        "83963a9fff3aac1a9c6dbfbad89943546286709fcad3593b4038ddab675b318c",
+        "bf52419c1737a6da9506b81332b7509ced830dd24699c04ae11e59776755da99",
+        "e9353545d0b5f2457294c6eb91d827ac1510bbd73eb7665f561327489a998803",
+        "b83001b0e18d46e36ed2f7743766aad452d11efec6a5b51357408439b862a4e7",
+        "d194dfabdb494ba026fe2cb0909baf6dc141103ea30605ba69d2c3bc84589c5e",
+        "834c0718e148809f3e357cdbf74a23a039e9af593a909459a60240859942b7f3",
+        "556f072b173f38e04444b0b7ceac2acf624cfd9bfb8075999d9bdf4114f19bd4",
+        "d1d8d5975036893887944750a8bf7160487d7f86b1d4b2b5343fb182701b1e70",
+        "beb30ea7f021e424f18af23700606ed0bce4ce9a6970257e0288c4f6b1cfe13c",
+        "f3c4065f8f220a15fa98d160f38a2c31aae64817c4ae432c0ae27d8254d01d19",
+        "144f87a0b7127e29db0593b230b91d8856652ed9bc8c6b9ab0cf0304757d429e",
+        "de8a4b04f6c88a88a594d79f0479c8ff10811f59b3dca696b301db1df246a9ee",
+        "81dfdb655bc36658cec421d14ad9433814e44e5ffc4754f8d34d60b9aa595d6f",
+        "4aa06b468eb589e2c471fee990db3f8c62d736d76d69899802d727c7bb705417",
+        "1b3bef7122a869315a17001ab03f2d063090dec332c799c32bb247536af18d24",
+        "908615184d5c87848800c497764c7ea10e6c96fd454534e187649043b4e93f5b",
+        "807ab8084e18f7838c41bb9f5dded88690219a293dd6330a842e05008f500a2e",
+        "fce2a5fcd65cb81eead149cb3177d50e8978057bb60ecfd4d03532d60bb895b9",
+        "55710f87984b3846226b90b620d43a08262f9ae446ae5653864ca7f6bd31e30f",
+        "698b29d7cbffd197f3d5d2cfdb046b31e2ae433520441bf0a47dba78403cec9b",
+        "4220e8d06d5ef0de78405d3c37a172fbab1274cd1f22a9dce7638329deef0062",
+        "143d46991dbd1f84717fce017e5dcafb5f6110fca80744047df3fa7a492d2a38"
+      ],
+      "requestBytes": 644776
+    },
+    {
+      "annotation": {
+        "id": "spoon-stir",
+        "split": "evaluation",
+        "asset": "IMG_8949.MOV",
+        "provenance": "Separate pre-existing user recording, scored after rules were declared. Manual visual onset: liquid first clearly swirls between 2.075 and 2.325 s; reference midpoint 2.20 s. Continuous spoon-and-mug action is one event. Same tabletop domain as development clip.",
+        "vocabulary": {
+          "stir": [
+            "stir",
+            "swirl",
+            "whisk",
+            "spoon.{0,25}(cup|mug|ceramic|clink)",
+            "(cup|mug|ceramic).{0,25}(spoon|clink)"
+          ]
+        },
+        "events": [
+          {
+            "id": "stir-onset",
+            "class": "stir",
+            "onset": 2.2,
+            "required": true
+          }
+        ]
+      },
+      "mediaSha256": "6a3bc808f5cc0294dd6ec4b1f757d5190ffde33314788c9eba98bfcc003342fc",
+      "duration": 9.93,
+      "frameTimes": [
+        0,
+        0.43,
+        0.859,
+        1.289,
+        1.718,
+        2.148,
+        2.577,
+        3.007,
+        3.437,
+        3.866,
+        4.296,
+        4.725,
+        5.155,
+        5.584,
+        6.014,
+        6.443,
+        6.873,
+        7.303,
+        7.732,
+        8.162,
+        8.591,
+        9.021,
+        9.45,
+        9.88
+      ],
+      "frameHashes": [
+        "088b2f5ac5888929d8b761b57576195cdfcad404d7f7d9dfea61046b022dd6d1",
+        "ee38e11d2be2d74d13f50c1c26b4290bb1a391a3d8e66282f33c3e59a1908467",
+        "c20cfc2e7692113e27b5e66843fbd98eb8d6fba3a79e8f6c73fb90bbcef53364",
+        "2707f7d73abee5596d058946809a4f903b348acf5a5dffc8b7921b36bdb37c46",
+        "bdc6b318fad5b927ac19de5df67b9a5f561dc1165dc8ce867002a06db0f4a671",
+        "8f93f7960de2c059708783eb3f204d65ad5094fd6d60be4bb0b3bf92c3b6fd09",
+        "5e7f1bb2d9a34359bf091754f20e37ef0bc7d058e20a3c8d3949d9061b6e871a",
+        "4c8a0193f9d37700a881fe39edd2033778da797a93601ca4fa48243c83bed2d0",
+        "61bf71102f9610073572282363b93d440eca748faff898f70ecdc1ae6fb19d92",
+        "a62c6c68dd9e5d101e59bd5eb85838f51e2a9090b1a2ab7b8f9c759d2681c303",
+        "78ea91efb7b0b947f8d91d00959034a40623dc2a628149e607627b42d7478d58",
+        "f8cfce613c304286cc237fdadc63cc46caba4b3b4fe8c3eb9a7778b48c106c4e",
+        "54b502b85e1ac6d004612745924a0c65150065aa8b1a47c69c637c29b4d847ff",
+        "b30e3fb263d22d29c8e0ced0b9a6f7dd276585166380f378d765e03127106d13",
+        "fc189a69e2112843bb25ca814b92d63a546d63a41b3d0428ad1d023bc3e49561",
+        "ad8b566936740bb725882ab105a412f7e6def4178e90d785c0aea39c02e3e3d1",
+        "0489e1c64e628cc77865479d3f3345ee32fe3710330c9a8f97c96fc34e0d765d",
+        "e66422ef1d9d5a7e0cf60aafadef704689b52d0ddd37cbfbc698a77392230dda",
+        "9fc508634b4dbc1e2d2094f6ed8fd5ecb3824ebdfc7113821e925761c3faa9db",
+        "5756c49783d8339e100255967cd1d347f880a3c69af31d114a0ba74608cfb485",
+        "a3427f2ed3fb305992826363a14a461c9d85d0b59d9681df5edb1473e601eea0",
+        "6d2e1a9a2be45e69b6fe4fd15a41e3ba47cda15249edc3db8d7bc60c2f174fab",
+        "2f61a98c94c5520b853c03491e56bdcec6c684461d2e479248c449119017853a",
+        "40aeb29c16f4661af80be74d09ab06f8ad98e3f8a3d899b504be07478f2eaade"
+      ],
+      "requestBytes": 569012
+    },
+    {
+      "annotation": {
+        "id": "covered-lens",
+        "split": "evaluation",
+        "asset": "covered-negative.mp4",
+        "provenance": "78.00–86.00 s from the user's behind-the-scenes recording. Visual inspection at 76.95 and 84.62 s shows a covered lens. Visibility-negative sanity control, not a representative quiet scene.",
+        "vocabulary": {},
+        "events": []
+      },
+      "mediaSha256": "d5ba3996e7f1bf809fb7b353e1afad398a06e0dc4d71dd4819e4ede9613dc228",
+      "duration": 7.97,
+      "frameTimes": [
+        0,
+        0.344,
+        0.689,
+        1.033,
+        1.377,
+        1.722,
+        2.066,
+        2.41,
+        2.755,
+        3.099,
+        3.443,
+        3.788,
+        4.132,
+        4.477,
+        4.821,
+        5.165,
+        5.51,
+        5.854,
+        6.198,
+        6.543,
+        6.887,
+        7.231,
+        7.576,
+        7.92
+      ],
+      "frameHashes": [
+        "0ec3d4dac09e82455a797170e80d02e88f6d5f9b2adc15fa5af37f127c93c509",
+        "e6e20f52a3a9b8e35405cde884e13012bb8a90b71a58e06a72a641f31ecbdd5e",
+        "be679201600d3c1d108ed89250026fa12a3cbb1d1dd6f372afc2fa32f8923a01",
+        "761e405b03372b234ee3a1cfc56726520344f55cf90ed0e2a217932159d73f16",
+        "87843de10a5e5963b5e80f9827622c83c3135fc7ef5475dde6c13e495eab40d8",
+        "3fe5529f0446c96b020c9dec6c3c1998fe782cba0a05514977f83874f46922fd",
+        "2623b72a2ab5e7fd7a78519a520fecc93a4ebffca17b98c07ec5d6cac592143a",
+        "a7e8b6db1a38c64c10806263dd1b01a7891bddf0b0fae3eeafc43ee3febb93a7",
+        "75fce1a44060e1e2907b91c799c18946970564dde04a07853373c72a441931fe",
+        "534bc5a13112045787e4060d2b9a8359a2adcf06d8854ddb924ebbaf55badedb",
+        "6e7cacc7c2f3505a3c44c94b0c4b7ee0a897c8d474b3fbd7b145a34770503212",
+        "c13e290315a0d4239d8daada6b76be0515182ede76840dff63672410ec0eb7c6",
+        "2258db8471fdee7e330fedc451c66bfdb4e1c346cb9dabd8586158815ada7e0e",
+        "7f46ba3d79046838038b5473ce10301977d22b8361bcd9954821ee23a4b93395",
+        "c89178688089efd549c67d015a2eb548c8879ef1645aa3383eae4f09f760bb0f",
+        "ef64df56dc054b03dc3f4ea60aca56401f1f02c81d70c0e9bdd52ea6cb0e6817",
+        "4a64fe3ec6995f404f353736a985f07461086afa68ed30e742db696edce254d7",
+        "2afb0b212d9930aa3c5bd3d1667eb25a713ba2711fd3c4b20af26d0d22777a01",
+        "a20b7c0aa7e7b679473d48c034861ace608bc403bf46e5c37cba13213f99480d",
+        "d15b241725a277971863cb2e149de319f5e0285a1071878f55f3230072bf079f",
+        "162911f8e6f34ba0a947f92855f2fd72e573f93168b22a3bee0ae2a093941746",
+        "27bfb5a8c9b186141ef25c3c07f06f57553c7d2f9b7657b09ec94dc3c515dd1c",
+        "66282f543bcdf0e6a227b5e9498f41458ecdca51edc2f03fc16b42aa2f694d56",
+        "789a9bd68a1cf9b5e52f693b76126874e7ac6046511a4856718e406bd6be745c"
+      ],
+      "requestBytes": 54940
+    }
+  ],
+  "runs": [
+    {
+      "clip": "tabletop-demo",
+      "split": "dev",
+      "run": 1,
+      "status": 200,
+      "response": {
+        "cues": [
+          {
+            "id": "cue-1",
+            "timestamp": 8.159,
+            "duration": 0.8,
+            "description": "Crumpling paper on table",
+            "materials": [
+              "newspaper"
+            ],
+            "instructions": "Crumple a sheet of newspaper tightly in your hand about 20 cm from your phone's built-in microphone.",
+            "rationale": "Between frame-8 (7.252s) and frame-9 (8.159s), the hand is actively crumpling the paper on the table.",
+            "evidenceFrameIds": [
+              "frame-8",
+              "frame-9"
+            ],
+            "category": "impact"
+          },
+          {
+            "id": "cue-2",
+            "timestamp": 12.691,
+            "duration": 1.5,
+            "description": "Coins spilling onto wooden table",
+            "materials": [
+              "coins"
+            ],
+            "instructions": "Tilt a small pile of coins out of your hand onto a hard wooden table about 20 cm from the phone's microphone.",
+            "rationale": "Between frame-13 (11.785s) and frame-14 (12.691s), coins are poured and scattered across the wooden surface.",
+            "evidenceFrameIds": [
+              "frame-13",
+              "frame-14"
+            ],
+            "category": "impact"
+          }
+        ],
+        "videoContext": "A person interacts with items on a wooden table, including a coffee mug, paper, and coins.",
+        "model": "gemini-3.5-flash-lite",
+        "diagnostics": {
+          "apiCalls": 1,
+          "framesAnalyzed": 24,
+          "duplicatesMerged": 0
+        }
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 2,
+            "duplicates": 0,
+            "matches": [
+              {
+                "event": "paper-crumple",
+                "cue": 0,
+                "error": 0.7409999999999997
+              }
+            ],
+            "falsePositives": [
+              {
+                "index": 1,
+                "description": "Coins spilling onto wooden table",
+                "time": 12.691,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "coin-drop"
+            ]
+          },
+          "0.25": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "Crumpling paper on table",
+                "time": 8.159,
+                "class": "paper"
+              },
+              {
+                "index": 1,
+                "description": "Coins spilling onto wooden table",
+                "time": 12.691,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "paper-crumple",
+              "coin-drop"
+            ]
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "Crumpling paper on table",
+                "time": 8.159,
+                "class": "paper"
+              },
+              {
+                "index": 1,
+                "description": "Coins spilling onto wooden table",
+                "time": 12.691,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "paper-crumple",
+              "coin-drop"
+            ]
+          }
+        },
+        "timestampErrors": [
+          0.741
+        ]
+      },
+      "latencyMs": 5222
+    },
+    {
+      "clip": "tabletop-demo",
+      "split": "dev",
+      "run": 2,
+      "status": 200,
+      "response": {
+        "cues": [
+          {
+            "id": "cue-1",
+            "timestamp": 8.159,
+            "duration": 0.5,
+            "description": "paper crumpling sound effect",
+            "materials": [
+              "newspaper"
+            ],
+            "instructions": "Crumple a piece of newspaper firmly in your hand right over your phone mic from about 20 cm away.",
+            "rationale": "The hand actively crumples the piece of paper between frame-8 and frame-9.",
+            "evidenceFrameIds": [
+              "frame-8",
+              "frame-9"
+            ],
+            "category": "effect"
+          },
+          {
+            "id": "cue-2",
+            "timestamp": 12.691,
+            "duration": 0.8,
+            "description": "coins spilling on table",
+            "materials": [
+              "coins"
+            ],
+            "instructions": "Tilt a small pile of coins out of your hand onto a hard table surface near your phone mic placed 20 cm away.",
+            "rationale": "Coins spill out onto the wooden surface between frame-13 and frame-14.",
+            "evidenceFrameIds": [
+              "frame-13",
+              "frame-14"
+            ],
+            "category": "impact"
+          }
+        ],
+        "videoContext": "A person interacts with a mug, crumples paper, and pours coins on a table.",
+        "model": "gemini-3.5-flash-lite",
+        "diagnostics": {
+          "apiCalls": 1,
+          "framesAnalyzed": 24,
+          "duplicatesMerged": 0
+        }
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 2,
+            "duplicates": 0,
+            "matches": [
+              {
+                "event": "paper-crumple",
+                "cue": 0,
+                "error": 0.7409999999999997
+              }
+            ],
+            "falsePositives": [
+              {
+                "index": 1,
+                "description": "coins spilling on table",
+                "time": 12.691,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "coin-drop"
+            ]
+          },
+          "0.25": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "paper crumpling sound effect",
+                "time": 8.159,
+                "class": "paper"
+              },
+              {
+                "index": 1,
+                "description": "coins spilling on table",
+                "time": 12.691,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "paper-crumple",
+              "coin-drop"
+            ]
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "paper crumpling sound effect",
+                "time": 8.159,
+                "class": "paper"
+              },
+              {
+                "index": 1,
+                "description": "coins spilling on table",
+                "time": 12.691,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "paper-crumple",
+              "coin-drop"
+            ]
+          }
+        },
+        "timestampErrors": [
+          0.741
+        ]
+      },
+      "latencyMs": 2889
+    },
+    {
+      "clip": "tabletop-demo",
+      "split": "dev",
+      "run": 3,
+      "status": 200,
+      "response": {
+        "cues": [
+          {
+            "id": "cue-1",
+            "timestamp": 8.159,
+            "duration": 0.5,
+            "description": "paper crumpling",
+            "materials": [
+              "newspaper"
+            ],
+            "instructions": "Crumple a sheet of newspaper firmly in your hand right in front of your laptop mic at about 20 cm distance.",
+            "rationale": "The hand actively squeezes and crumples the paper sheet between frame-7 and frame-8.",
+            "evidenceFrameIds": [
+              "frame-7",
+              "frame-8"
+            ],
+            "category": "effect"
+          },
+          {
+            "id": "cue-2",
+            "timestamp": 12.691,
+            "duration": 1,
+            "description": "coins spilling onto table",
+            "materials": [
+              "coins"
+            ],
+            "instructions": "Tip a small handful of coins out onto a hard wooden table surface about 20 cm away from your laptop microphone.",
+            "rationale": "Coins pour out of the hand and scatter across the wooden table between frame-13 and frame-14.",
+            "evidenceFrameIds": [
+              "frame-13",
+              "frame-14"
+            ],
+            "category": "impact"
+          }
+        ],
+        "videoContext": "A person interacts with a mug, crumples paper, and spills coins on a dark wooden table.",
+        "model": "gemini-3.5-flash-lite",
+        "diagnostics": {
+          "apiCalls": 1,
+          "framesAnalyzed": 24,
+          "duplicatesMerged": 0
+        }
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 2,
+            "duplicates": 0,
+            "matches": [
+              {
+                "event": "paper-crumple",
+                "cue": 0,
+                "error": 0.7409999999999997
+              }
+            ],
+            "falsePositives": [
+              {
+                "index": 1,
+                "description": "coins spilling onto table",
+                "time": 12.691,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "coin-drop"
+            ]
+          },
+          "0.25": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "paper crumpling",
+                "time": 8.159,
+                "class": "paper"
+              },
+              {
+                "index": 1,
+                "description": "coins spilling onto table",
+                "time": 12.691,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "paper-crumple",
+              "coin-drop"
+            ]
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 2,
+            "fn": 3,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "paper crumpling",
+                "time": 8.159,
+                "class": "paper"
+              },
+              {
+                "index": 1,
+                "description": "coins spilling onto table",
+                "time": 12.691,
+                "class": "coins"
+              }
+            ],
+            "missed": [
+              "mug-contact",
+              "paper-crumple",
+              "coin-drop"
+            ]
+          }
+        },
+        "timestampErrors": [
+          0.741
+        ]
+      },
+      "latencyMs": 3024
+    },
+    {
+      "clip": "spoon-stir",
+      "split": "evaluation",
+      "run": 1,
+      "status": 200,
+      "response": {
+        "cues": [],
+        "videoContext": "A person stirs a cup of coffee with a spoon on a wooden table.",
+        "model": "gemini-3.5-flash-lite",
+        "diagnostics": {
+          "apiCalls": 1,
+          "framesAnalyzed": 24,
+          "duplicatesMerged": 0
+        }
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": [
+              "stir-onset"
+            ]
+          },
+          "0.25": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": [
+              "stir-onset"
+            ]
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 1,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": [
+              "stir-onset"
+            ]
+          }
+        },
+        "timestampErrors": []
+      },
+      "latencyMs": 3242
+    },
+    {
+      "clip": "spoon-stir",
+      "split": "evaluation",
+      "run": 2,
+      "status": 200,
+      "response": {
+        "cues": [
+          {
+            "id": "cue-1",
+            "timestamp": 8.162,
+            "duration": 0.4,
+            "description": "Coffee mug resting on wood block",
+            "materials": [
+              "coffee mug",
+              "wood block"
+            ],
+            "instructions": "Tap a coffee mug onto a wooden table surface 20 cm away from your laptop's built-in microphone.",
+            "rationale": "The spoon is lifted away from the coffee mug between frame-18 (7.732s) and frame-19 (8.162s).",
+            "evidenceFrameIds": [
+              "frame-18",
+              "frame-19"
+            ],
+            "category": "impact"
+          }
+        ],
+        "videoContext": "A hand stirs liquid inside a coffee mug resting on a wooden table.",
+        "model": "gemini-3.5-flash-lite",
+        "diagnostics": {
+          "apiCalls": 1,
+          "framesAnalyzed": 24,
+          "duplicatesMerged": 0
+        }
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "Coffee mug resting on wood block",
+                "time": 8.162,
+                "class": null
+              }
+            ],
+            "missed": [
+              "stir-onset"
+            ]
+          },
+          "0.25": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "Coffee mug resting on wood block",
+                "time": 8.162,
+                "class": null
+              }
+            ],
+            "missed": [
+              "stir-onset"
+            ]
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "Coffee mug resting on wood block",
+                "time": 8.162,
+                "class": null
+              }
+            ],
+            "missed": [
+              "stir-onset"
+            ]
+          }
+        },
+        "timestampErrors": []
+      },
+      "latencyMs": 2635
+    },
+    {
+      "clip": "spoon-stir",
+      "split": "evaluation",
+      "run": 3,
+      "status": 200,
+      "response": {
+        "cues": [
+          {
+            "id": "cue-1",
+            "timestamp": 6.873,
+            "duration": 0.4,
+            "description": "Coffee mug being stirred with spoon",
+            "materials": [
+              "coffee mug"
+            ],
+            "instructions": "Hold a spoon and stir liquid inside a coffee mug close to your phone mic at 20 cm.",
+            "rationale": "The spoon starts continuous stirring motion against the inner wall of the coffee mug around frame-16.",
+            "evidenceFrameIds": [
+              "frame-15",
+              "frame-16"
+            ],
+            "category": "impact"
+          }
+        ],
+        "videoContext": "A person stirs coffee inside a mug resting on a wooden table.",
+        "model": "gemini-3.5-flash-lite",
+        "diagnostics": {
+          "apiCalls": 1,
+          "framesAnalyzed": 24,
+          "duplicatesMerged": 0
+        }
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "Coffee mug being stirred with spoon",
+                "time": 6.873,
+                "class": "stir"
+              }
+            ],
+            "missed": [
+              "stir-onset"
+            ]
+          },
+          "0.25": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "Coffee mug being stirred with spoon",
+                "time": 6.873,
+                "class": "stir"
+              }
+            ],
+            "missed": [
+              "stir-onset"
+            ]
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 1,
+            "fn": 1,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [
+              {
+                "index": 0,
+                "description": "Coffee mug being stirred with spoon",
+                "time": 6.873,
+                "class": "stir"
+              }
+            ],
+            "missed": [
+              "stir-onset"
+            ]
+          }
+        },
+        "timestampErrors": []
+      },
+      "latencyMs": 3960
+    },
+    {
+      "clip": "covered-lens",
+      "split": "evaluation",
+      "run": 1,
+      "status": 200,
+      "response": {
+        "cues": [],
+        "videoContext": "The provided video frames are completely black with no visible action or objects.",
+        "model": "gemini-3.5-flash-lite",
+        "diagnostics": {
+          "apiCalls": 1,
+          "framesAnalyzed": 24,
+          "duplicatesMerged": 0
+        }
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          },
+          "0.25": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          }
+        },
+        "timestampErrors": []
+      },
+      "latencyMs": 5369
+    },
+    {
+      "clip": "covered-lens",
+      "split": "evaluation",
+      "run": 2,
+      "status": 200,
+      "response": {
+        "cues": [],
+        "videoContext": "The provided video frames are completely black with no visible actions or objects to generate Foley sound effects.",
+        "model": "gemini-3.5-flash-lite",
+        "diagnostics": {
+          "apiCalls": 1,
+          "framesAnalyzed": 24,
+          "duplicatesMerged": 0
+        }
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          },
+          "0.25": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          }
+        },
+        "timestampErrors": []
+      },
+      "latencyMs": 4950
+    },
+    {
+      "clip": "covered-lens",
+      "split": "evaluation",
+      "run": 3,
+      "status": 200,
+      "response": {
+        "cues": [],
+        "videoContext": "The provided video frames are completely black with no visible actions or objects.",
+        "model": "gemini-3.5-flash-lite",
+        "diagnostics": {
+          "apiCalls": 1,
+          "framesAnalyzed": 24,
+          "duplicatesMerged": 0
+        }
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          },
+          "0.25": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          }
+        },
+        "timestampErrors": []
+      },
+      "latencyMs": 4462
+    }
+  ],
+  "summary": {
+    "requests": 9,
+    "successful": 9,
+    "failed": 0,
+    "byTolerance": {
+      "1": {
+        "tp": 3,
+        "fp": 5,
+        "fn": 9,
+        "duplicates": 0,
+        "precision": 0.375,
+        "recall": 0.25,
+        "f1": 0.3
+      },
+      "0.25": {
+        "tp": 0,
+        "fp": 8,
+        "fn": 12,
+        "duplicates": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      },
+      "0.5": {
+        "tp": 0,
+        "fp": 8,
+        "fn": 12,
+        "duplicates": 0,
+        "precision": 0,
+        "recall": 0,
+        "f1": 0
+      }
+    },
+    "timingForClassMatchesWithinTwoSeconds": {
+      "count": 3,
+      "mean": 0.741,
+      "median": 0.741,
+      "p90": 0.741,
+      "buckets": [
+        0,
+        0,
+        3,
+        0
+      ]
+    },
+    "latencyMs": {
+      "median": 3960,
+      "p90": 5251.4
+    },
+    "perClip": {
+      "tabletop-demo": {
+        "successfulRuns": 3,
+        "cueCounts": [
+          2,
+          2,
+          2
+        ],
+        "oneSecondHits": [
+          1,
+          1,
+          1
+        ]
+      },
+      "spoon-stir": {
+        "successfulRuns": 3,
+        "cueCounts": [
+          0,
+          1,
+          1
+        ],
+        "oneSecondHits": [
+          0,
+          0,
+          0
+        ]
+      },
+      "covered-lens": {
+        "successfulRuns": 3,
+        "cueCounts": [
+          0,
+          0,
+          0
+        ],
+        "oneSecondHits": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

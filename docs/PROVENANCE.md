@@ -1,0 +1,9 @@
+# Submission provenance
+
+The organizer-facing project and video already existed before this work. The current local tag, `submission-2026-12-11`, resolves to `93ee16735bec30a230b3455ebeb84c95b30395b0`, committed December 11 at 5:49 p.m. ET. It is the **best-supported source snapshot**. The commit time is later than the local final video copy and exported cue sheet. The source matches important behavior visible in the film, including manual cues and mix export. There is no pre-deadline source commit or deployment hash establishing byte identity.
+
+The local final video examined was `FoleyRoom_Final_Submission_v3.mp4` (171.201 s; SHA-256 `64a6d7c39a32d0adf8dcd8eb2f249e1828dca449d35117a5044a123f96a0a4a7`). It shows the manual mug cue around 1:08, timing and blend around 1:19–1:31, and sample comparison around 1:42–1:53. It was used as corroborating evidence; the upload's file hash is unavailable. The [submitted video](https://www.youtube.com/watch?v=hiHIIgIjYdg) and [project entry](https://aibuilderschallenge-na-platform.bemyapp.com/#/projects/6b1c4e8c71f5a4d68c46fd1e) are unchanged.
+
+**Original artifacts.** User footage SHA-256 `468f4ec6cf0a28f97d0bceb10bdc7e7fd26428941dc9227e077942e40e881f6d`; original WAV SHA-256 `0ec5d27a6c02bd8641a076b1d6b8ddc2b62e64d6eb8b33ec3783b2f15d4bfd9b`; cue sheet SHA-256 `1115ba9087fe7f36dceff8adc357e79dc45d7fcf257300c55043067d83ecd90c`. The cue sheet records initial/final offsets for mug (4.00/3.89 s), paper (10.425/8.25 s), and coins (19.953/15.00 s).
+
+**Post-submission additions.** The replay route, public-ready packaging, benchmark, technical brief and QA are supplementary. The archived detector and audio mixer are unchanged in the evidence branch. The pre-existing Claude experiment was copied for reproducibility and left in its original checkout. No new feature is being represented as a submitted feature.

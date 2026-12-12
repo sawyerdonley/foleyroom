@@ -721,3 +721,9 @@ body { overflow-x: hidden; }
 .cue-block-manual { border-top-style: dashed; }
 .cue-analysis-error { height: auto; align-items: flex-start; padding: 8px 0; text-align: left; }
 .cue-analysis-error .error-icon { display: none; }
+
+.sample-intro, .sample-note, .sample-track { padding: 10px 12px; background: var(--surface); border-bottom: 1px solid var(--border); }
+.sample-intro p, .sample-note { font-size: 12px; color: var(--muted); }
+.sample-intro p { margin-top: 8px; }
+.sample-note a { color: var(--amber); }
+.sample-track audio { display: block; margin-top: 6px; }

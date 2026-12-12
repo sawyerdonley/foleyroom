@@ -1,5 +1,3 @@
-> Historical document from the archived development snapshot. For the public release and current evidence, switch to the main branch.
-
 # BOB_USAGE.md — IBM Bob Development Contributions
 
 This document describes how IBM Bob (AI coding assistant) was used to build FoleyRoom during the IBM AI Builders Challenge.

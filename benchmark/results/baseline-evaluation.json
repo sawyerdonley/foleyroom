@@ -1,0 +1,620 @@
+{
+  "version": "93ee167",
+  "capturedAt": "2026-12-12T16:34:27.576Z",
+  "health": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "geminiConfigured": true,
+    "watsonxConfigured": false
+  },
+  "materials": [
+    "newspaper",
+    "paper bag",
+    "book",
+    "shoes",
+    "gravel",
+    "rice",
+    "keys",
+    "coins",
+    "plastic bag",
+    "cardboard",
+    "rubber band",
+    "glass",
+    "coffee mug",
+    "pen",
+    "scissors",
+    "fabric",
+    "wood block"
+  ],
+  "samples": [
+    {
+      "annotation": {
+        "id": "spoon-stir",
+        "split": "evaluation",
+        "asset": "IMG_8949.MOV",
+        "provenance": "Separate pre-existing user recording, scored after rules were declared. Manual visual onset: liquid first clearly swirls between 2.075 and 2.325 s; reference midpoint 2.20 s. Continuous spoon-and-mug action is one event. Same tabletop domain as development clip.",
+        "vocabulary": {
+          "stir": [
+            "stir",
+            "swirl",
+            "whisk",
+            "spoon.{0,25}(cup|mug|ceramic|clink)",
+            "(cup|mug|ceramic).{0,25}(spoon|clink)"
+          ]
+        },
+        "events": [
+          {
+            "id": "stir-onset",
+            "class": "stir",
+            "onset": 2.2,
+            "required": true
+          }
+        ]
+      },
+      "mediaSha256": "6a3bc808f5cc0294dd6ec4b1f757d5190ffde33314788c9eba98bfcc003342fc",
+      "duration": 9.93,
+      "frameTimes": [
+        0,
+        0.898,
+        1.796,
+        2.695,
+        3.593,
+        4.491,
+        5.389,
+        6.287,
+        7.185,
+        8.084,
+        8.982,
+        9.88
+      ],
+      "frameHashes": [
+        "088b2f5ac5888929d8b761b57576195cdfcad404d7f7d9dfea61046b022dd6d1",
+        "58e363be9ac443b4ae75ec43b1c83bd932216cb270d44a97c8f7ecdb987edb4c",
+        "cee9347f8300a2dcbaeb96e72291c4dce646af88f13a90d7408d9b6fe7efe8b8",
+        "1f25da2bd4206fd36d5f37a75b2a7e7b16aa6931d2edfa3fbd1bcfbf377394e9",
+        "5e1e8e3af76f3aff385068fd352c04286f8294aa952bb7b064e3d1e0fd775abb",
+        "6f6885250fc96a0e2171b3772f43e33848cafa2a20af1035fe6f50c09f5b6e78",
+        "4e92d0c31ff6808f05bda679017e002273be6065c9c8651c3ba76be68387ee0a",
+        "509d64328f6a2464c05730adbac546c8513384ff16884036c19b6fb1756f0d2a",
+        "2f54e044054b82e5e0d7e925a8aa011042f512033146e4b937479694a4c89a0e",
+        "441340f5c9d323b5882220299f2eecfe5170b6316b6faf3ae587aeab44316e82",
+        "ca702ee830a09609dc6e1fd8e5c458f1c0c5389a7ec1d1bf933bbe243349c34c",
+        "40aeb29c16f4661af80be74d09ab06f8ad98e3f8a3d899b504be07478f2eaade"
+      ],
+      "requestBytes": 286302
+    },
+    {
+      "annotation": {
+        "id": "covered-lens",
+        "split": "evaluation",
+        "asset": "covered-negative.mp4",
+        "provenance": "78.00–86.00 s from the user's behind-the-scenes recording. Visual inspection at 76.95 and 84.62 s shows a covered lens. Visibility-negative sanity control, not a representative quiet scene.",
+        "vocabulary": {},
+        "events": []
+      },
+      "mediaSha256": "d5ba3996e7f1bf809fb7b353e1afad398a06e0dc4d71dd4819e4ede9613dc228",
+      "duration": 7.97,
+      "frameTimes": [
+        0,
+        0.72,
+        1.44,
+        2.16,
+        2.88,
+        3.6,
+        4.32,
+        5.04,
+        5.76,
+        6.48,
+        7.2,
+        7.92
+      ],
+      "frameHashes": [
+        "0ec3d4dac09e82455a797170e80d02e88f6d5f9b2adc15fa5af37f127c93c509",
+        "43e146098b05325e3135e6794e3ff7dbb9804eeb31215b9fbb9ae031329afae7",
+        "87843de10a5e5963b5e80f9827622c83c3135fc7ef5475dde6c13e495eab40d8",
+        "e8b6e7119490b45ee5a0ee607f1ef9e12a20a324a5e1bb6413dc35b241ad6886",
+        "b9823a800ac43d9eaf4a95933d416b80678974ec5fa54dc53fdddb996b4ed477",
+        "d86d2e3d2288e8a783aae72096cb723d617443cb79452eee5270ea084b2560ff",
+        "19dd6bb72fe7fafe4049713b467dc068ef3c31dd53873c81ae400b813b8e73ef",
+        "407423df1071c015a35b83cc6eff2438fad2528e08ef5d7c4e249692c91f34d7",
+        "5ac04ef9c0414c64efb2922aad5086c6096ca0ed6014456c1d05d4f27ffb5920",
+        "7c3ed830a2f9c669f094eddcadc569d2f856987f787b7aed5385575aa543bb29",
+        "62c3ebaeff9946649f4dbad4149869e047638670970cbfd54aec809cd7e2fbe9",
+        "789a9bd68a1cf9b5e52f693b76126874e7ac6046511a4856718e406bd6be745c"
+      ],
+      "requestBytes": 27602
+    }
+  ],
+  "runs": [
+    {
+      "clip": "spoon-stir",
+      "split": "evaluation",
+      "run": 1,
+      "status": 200,
+      "response": {
+        "cues": [
+          {
+            "id": "cue-1",
+            "timestamp": 2.245,
+            "duration": 2.694,
+            "description": "Spoon stirring coffee mug",
+            "materials": [
+              "coffee mug"
+            ],
+            "instructions": "Stir a spoon rapidly inside a coffee mug to simulate liquid swirling. Hold your phone 15 cm above the rim.",
+            "rationale": "Between frame-2 (1.796s) and frame-3 (2.695s), the hand begins stirring the coffee inside the mug.",
+            "evidenceFrameIds": [
+              "frame-2",
+              "frame-3"
+            ],
+            "category": "impact"
+          }
+        ],
+        "videoContext": "A hand stirs coffee inside a mug resting on a wooden table.",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [
+              {
+                "event": "stir-onset",
+                "cue": 0,
+                "error": 0.04499999999999993
+              }
+            ],
+            "falsePositives": [],
+            "missed": []
+          },
+          "0.25": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [
+              {
+                "event": "stir-onset",
+                "cue": 0,
+                "error": 0.04499999999999993
+              }
+            ],
+            "falsePositives": [],
+            "missed": []
+          },
+          "0.5": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [
+              {
+                "event": "stir-onset",
+                "cue": 0,
+                "error": 0.04499999999999993
+              }
+            ],
+            "falsePositives": [],
+            "missed": []
+          }
+        },
+        "timestampErrors": [
+          0.045
+        ]
+      },
+      "latencyMs": 2327
+    },
+    {
+      "clip": "spoon-stir",
+      "split": "evaluation",
+      "run": 2,
+      "status": 200,
+      "response": {
+        "cues": [
+          {
+            "id": "cue-1",
+            "timestamp": 2.245,
+            "duration": 5.839,
+            "description": "Stirring liquid inside a coffee mug",
+            "materials": [
+              "coffee mug",
+              "pen"
+            ],
+            "instructions": "Use a pen to stir liquid inside a coffee mug in circular motions. Position your phone 20 cm away from the mug to capture the liquid sloshing.",
+            "rationale": "The spoon enters the mug around frame-2 (1.796s) and starts stirring continuously until it is pulled out around frame-11 (9.880s).",
+            "evidenceFrameIds": [
+              "frame-2",
+              "frame-11"
+            ],
+            "category": "movement"
+          }
+        ],
+        "videoContext": "A hand stirs coffee inside a white mug on a wooden table.",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [
+              {
+                "event": "stir-onset",
+                "cue": 0,
+                "error": 0.04499999999999993
+              }
+            ],
+            "falsePositives": [],
+            "missed": []
+          },
+          "0.25": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [
+              {
+                "event": "stir-onset",
+                "cue": 0,
+                "error": 0.04499999999999993
+              }
+            ],
+            "falsePositives": [],
+            "missed": []
+          },
+          "0.5": {
+            "tp": 1,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [
+              {
+                "event": "stir-onset",
+                "cue": 0,
+                "error": 0.04499999999999993
+              }
+            ],
+            "falsePositives": [],
+            "missed": []
+          }
+        },
+        "timestampErrors": [
+          0.045
+        ]
+      },
+      "latencyMs": 1241
+    },
+    {
+      "clip": "spoon-stir",
+      "split": "evaluation",
+      "run": 3,
+      "status": 200,
+      "response": {
+        "cues": [
+          {
+            "id": "cue-1",
+            "timestamp": 2.245,
+            "duration": 0.4,
+            "description": "Spoon clinking against coffee mug",
+            "materials": [
+              "coffee mug"
+            ],
+            "instructions": "Hold a metal spoon and a coffee mug. Gently tap the inside rim of the mug with the spoon. Place your phone 15 cm away to capture the clear metallic ring.",
+            "rationale": "The spoon makes its first contact with the inner wall of the coffee mug between frame-2 and frame-3.",
+            "evidenceFrameIds": [
+              "frame-2",
+              "frame-3"
+            ],
+            "category": "impact"
+          },
+          {
+            "id": "cue-2",
+            "timestamp": 9.88,
+            "duration": 0.05,
+            "description": "Spoon resting on coffee mug",
+            "materials": [
+              "coffee mug"
+            ],
+            "instructions": "Hold the spoon and let it rest against the rim of the coffee mug. Place your phone 15 cm away to record the light metallic tap.",
+            "rationale": "The spoon is seen coming to rest against the edge of the coffee mug in the final frame.",
+            "evidenceFrameIds": [
+              "frame-11"
+            ],
+            "category": "impact"
+          }
+        ],
+        "videoContext": "A person stirs a liquid in a Starbucks coffee mug with a metal spoon.",
+        "model": "gemini-3.1-flash-lite"
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [
+              {
+                "event": "stir-onset",
+                "cue": 0,
+                "error": 0.04499999999999993
+              }
+            ],
+            "falsePositives": [
+              {
+                "index": 1,
+                "description": "Spoon resting on coffee mug",
+                "time": 9.88,
+                "class": "stir"
+              }
+            ],
+            "missed": []
+          },
+          "0.25": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [
+              {
+                "event": "stir-onset",
+                "cue": 0,
+                "error": 0.04499999999999993
+              }
+            ],
+            "falsePositives": [
+              {
+                "index": 1,
+                "description": "Spoon resting on coffee mug",
+                "time": 9.88,
+                "class": "stir"
+              }
+            ],
+            "missed": []
+          },
+          "0.5": {
+            "tp": 1,
+            "fp": 1,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [
+              {
+                "event": "stir-onset",
+                "cue": 0,
+                "error": 0.04499999999999993
+              }
+            ],
+            "falsePositives": [
+              {
+                "index": 1,
+                "description": "Spoon resting on coffee mug",
+                "time": 9.88,
+                "class": "stir"
+              }
+            ],
+            "missed": []
+          }
+        },
+        "timestampErrors": [
+          0.045
+        ]
+      },
+      "latencyMs": 3713
+    },
+    {
+      "clip": "covered-lens",
+      "split": "evaluation",
+      "run": 1,
+      "status": 200,
+      "response": {
+        "cues": [],
+        "videoContext": "The provided video frames are completely black and show no visual action or objects.",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          },
+          "0.25": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          }
+        },
+        "timestampErrors": []
+      },
+      "latencyMs": 2218
+    },
+    {
+      "clip": "covered-lens",
+      "split": "evaluation",
+      "run": 2,
+      "status": 200,
+      "response": {
+        "cues": [],
+        "videoContext": "The provided video frames are completely black and show no visual content or actions.",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          },
+          "0.25": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          }
+        },
+        "timestampErrors": []
+      },
+      "latencyMs": 1245
+    },
+    {
+      "clip": "covered-lens",
+      "split": "evaluation",
+      "run": 3,
+      "status": 200,
+      "response": {
+        "cues": [],
+        "videoContext": "The video clip is entirely black and shows no visual action or subject.",
+        "model": "gemini-3.5-flash-lite"
+      },
+      "score": {
+        "byTolerance": {
+          "1": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          },
+          "0.25": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          },
+          "0.5": {
+            "tp": 0,
+            "fp": 0,
+            "fn": 0,
+            "duplicates": 0,
+            "matches": [],
+            "falsePositives": [],
+            "missed": []
+          }
+        },
+        "timestampErrors": []
+      },
+      "latencyMs": 1272
+    }
+  ],
+  "summary": {
+    "requests": 6,
+    "successful": 6,
+    "failed": 0,
+    "byTolerance": {
+      "1": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "duplicates": 0,
+        "precision": 0.75,
+        "recall": 1,
+        "f1": 0.8571
+      },
+      "0.25": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "duplicates": 0,
+        "precision": 0.75,
+        "recall": 1,
+        "f1": 0.8571
+      },
+      "0.5": {
+        "tp": 3,
+        "fp": 1,
+        "fn": 0,
+        "duplicates": 0,
+        "precision": 0.75,
+        "recall": 1,
+        "f1": 0.8571
+      }
+    },
+    "timingForClassMatchesWithinTwoSeconds": {
+      "count": 3,
+      "mean": 0.045,
+      "median": 0.045,
+      "p90": 0.045,
+      "buckets": [
+        3,
+        0,
+        0,
+        0
+      ]
+    },
+    "latencyMs": {
+      "median": 1745,
+      "p90": 3020
+    },
+    "perClip": {
+      "spoon-stir": {
+        "successfulRuns": 3,
+        "cueCounts": [
+          1,
+          1,
+          2
+        ],
+        "oneSecondHits": [
+          1,
+          1,
+          1
+        ]
+      },
+      "covered-lens": {
+        "successfulRuns": 3,
+        "cueCounts": [
+          0,
+          0,
+          0
+        ],
+        "oneSecondHits": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "summary": {
+    "label": "upgrade-24f",
+    "split": "dev",
+    "frames": 24,
+    "runs": 5,
+    "succeeded": 5,
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "tolerance": 0.75,
+    "refine": false,
+    "apiCallsPerAnalysis": 1,
+    "precision": 0.4666666666666666,
+    "recall": 0.3333333333333333,
+    "f1": 0.3866666666666666,
+    "meanAbsError": 0.7409999999999997,
+    "latencyMs": {
+      "mean": 3372.6,
+      "min": 2729,
+      "max": 4678
+    },
+    "date": "2026-12-11T22:54:33.309Z"
+  },
+  "results": [
+    {
+      "clip": "original-demo.mov",
+      "run": 1,
+      "status": 200,
+      "latencyMs": 4678,
+      "model": "gemini-3.5-flash-lite",
+      "apiCalls": 1,
+      "predicted": [
+        8.159,
+        12.691
+      ],
+      "matches": [
+        {
+          "label": "paper crumpled",
+          "required": true,
+          "predicted": 8.159,
+          "error": 0.7409999999999997
+        }
+      ],
+      "tp": 1,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.5,
+      "recall": 0.3333333333333333,
+      "f1": 0.4,
+      "meanAbsError": 0.7409999999999997,
+      "cues": [
+        {
+          "t": 8.159,
+          "d": "Crumpling paper on table"
+        },
+        {
+          "t": 12.691,
+          "d": "Pouring coins onto wooden table"
+        }
+      ]
+    },
+    {
+      "clip": "original-demo.mov",
+      "run": 2,
+      "status": 200,
+      "latencyMs": 2966,
+      "model": "gemini-3.5-flash-lite",
+      "apiCalls": 1,
+      "predicted": [
+        8.159,
+        12.691
+      ],
+      "matches": [
+        {
+          "label": "paper crumpled",
+          "required": true,
+          "predicted": 8.159,
+          "error": 0.7409999999999997
+        }
+      ],
+      "tp": 1,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.5,
+      "recall": 0.3333333333333333,
+      "f1": 0.4,
+      "meanAbsError": 0.7409999999999997,
+      "cues": [
+        {
+          "t": 8.159,
+          "d": "Crumpling paper on table"
+        },
+        {
+          "t": 12.691,
+          "d": "Coins spilling onto wooden table"
+        }
+      ]
+    },
+    {
+      "clip": "original-demo.mov",
+      "run": 3,
+      "status": 200,
+      "latencyMs": 3524,
+      "model": "gemini-3.5-flash-lite",
+      "apiCalls": 1,
+      "predicted": [
+        0.907,
+        8.159,
+        12.691
+      ],
+      "matches": [
+        {
+          "label": "paper crumpled",
+          "required": true,
+          "predicted": 8.159,
+          "error": 0.7409999999999997
+        }
+      ],
+      "tp": 1,
+      "fp": 2,
+      "fn": 2,
+      "precision": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "f1": 0.3333333333333333,
+      "meanAbsError": 0.7409999999999997,
+      "cues": [
+        {
+          "t": 0.907,
+          "d": "Coffee mug placed on table"
+        },
+        {
+          "t": 8.159,
+          "d": "Paper crumpling sound effect"
+        },
+        {
+          "t": 12.691,
+          "d": "Coins spilling onto wooden table"
+        }
+      ]
+    },
+    {
+      "clip": "original-demo.mov",
+      "run": 4,
+      "status": 200,
+      "latencyMs": 2966,
+      "model": "gemini-3.5-flash-lite",
+      "apiCalls": 1,
+      "predicted": [
+        8.159,
+        11.785
+      ],
+      "matches": [
+        {
+          "label": "paper crumpled",
+          "required": true,
+          "predicted": 8.159,
+          "error": 0.7409999999999997
+        }
+      ],
+      "tp": 1,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.5,
+      "recall": 0.3333333333333333,
+      "f1": 0.4,
+      "meanAbsError": 0.7409999999999997,
+      "cues": [
+        {
+          "t": 8.159,
+          "d": "Crumpling a piece of paper"
+        },
+        {
+          "t": 11.785,
+          "d": "Pouring coins onto a table"
+        }
+      ]
+    },
+    {
+      "clip": "original-demo.mov",
+      "run": 5,
+      "status": 200,
+      "latencyMs": 2729,
+      "model": "gemini-3.5-flash-lite",
+      "apiCalls": 1,
+      "predicted": [
+        8.159,
+        12.691
+      ],
+      "matches": [
+        {
+          "label": "paper crumpled",
+          "required": true,
+          "predicted": 8.159,
+          "error": 0.7409999999999997
+        }
+      ],
+      "tp": 1,
+      "fp": 1,
+      "fn": 2,
+      "precision": 0.5,
+      "recall": 0.3333333333333333,
+      "f1": 0.4,
+      "meanAbsError": 0.7409999999999997,
+      "cues": [
+        {
+          "t": 8.159,
+          "d": "Paper crumpling sound effect"
+        },
+        {
+          "t": 12.691,
+          "d": "Coins spilling onto wooden table"
+        }
+      ]
+    }
+  ]
+}

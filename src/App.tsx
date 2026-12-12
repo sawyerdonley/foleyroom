@@ -5,12 +5,15 @@ import { MaterialInventory } from './components/MaterialInventory'
 import { RecordingPanel } from './components/RecordingPanel'
 import { Timeline } from './components/Timeline'
 import { ExportPanel } from './components/ExportPanel'
+import { DemoSample } from './components/DemoSample'
 import { VideoUpload } from './components/VideoUpload'
 import { extractFrames, getVideoDuration } from './lib/frameExtractor'
 import './App.css'
 
 function Workspace() {
   const { state, dispatch, provider } = useApp()
+  const showSample = new URLSearchParams(window.location.search).get('demo') === '1'
+  const [sampleLoaded, setSampleLoaded] = useState(false)
   const [selectedCueId, setSelectedCueId] = useState<string | null>(null)
   const fileInputRef = useRef<HTMLInputElement>(null)
   const playerPanelRef = useRef<HTMLDivElement>(null)
@@ -68,7 +71,7 @@ function Workspace() {
   const handleReplaceVideo = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0]
     e.target.value = ''
-    if (file) void analyze(file)
+    if (file) { setSampleLoaded(false); void analyze(file) }
   }, [analyze])
 
   return (
@@ -79,9 +82,9 @@ function Workspace() {
           <span className="brand-tagline">Make sound effects for your video</span>
         </div>
         <div className="header-right">
-          {providerBadge}
+          {showSample ? <span className="badge badge-amber">Submitted cue replay</span> : providerBadge}
           {state.isAnalyzing && <span className="analyzing-badge">Analyzing scene…</span>}
-          {hasVideo && (
+          {hasVideo && !showSample && (
             <>
               <button
                 className="btn btn-ghost btn-sm"
@@ -118,7 +121,12 @@ function Workspace() {
 
       <main className="workspace">
         <div className="left-panel" ref={playerPanelRef}>
-          {hasVideo ? <SyncedPlayer key={state.videoRevision} /> : <VideoUpload onFile={analyze} disabled={state.isAnalyzing} />}
+          {showSample && !hasVideo && <DemoSample onLoaded={() => setSampleLoaded(true)} />}
+          {sampleLoaded && <div className="sample-note">
+            Choose Silent Preview or Foley Mix and press Play. <a href="./sample/original-mix.wav" download>Original exported WAV</a>
+          </div>}
+          {hasVideo && <SyncedPlayer key={state.videoRevision} />}
+          {!hasVideo && !showSample && <VideoUpload onFile={analyze} disabled={state.isAnalyzing} />}
           <ExportPanel />
           <MaterialInventory />
         </div>
@@ -171,6 +179,7 @@ function Workspace() {
               nextCue={nextCue}
               onNextCue={selectCue}
               onExport={focusExport}
+              isSample={sampleLoaded}
             />
           )}
 

@@ -1,0 +1,17 @@
+{
+  "id": "tabletop-demo",
+  "split": "dev",
+  "asset": "08_Original_Video.mov.MOV",
+  "provenance": "Archived manual audio/on-screen annotation inherited from Claude's December 11 evaluation. Related to the submitted video, so development only.",
+  "vocabulary": {
+    "mug": ["mug", "\\bcup\\b", "ceramic"],
+    "paper": ["paper", "crumpl", "rustl"],
+    "coins": ["coin", "metallic", "change clink"]
+  },
+  "events": [
+    {"id":"mug-contact","class":"mug","onset":3.67,"required":true},
+    {"id":"mug-reposition","class":"mug","onset":5.85,"required":false},
+    {"id":"paper-crumple","class":"paper","onset":8.9,"required":true},
+    {"id":"coin-drop","class":"coins","onset":15.3,"required":true}
+  ]
+}

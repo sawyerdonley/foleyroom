@@ -5,6 +5,7 @@ import { startRecording, importAudioFile, type RecordingAnalysis } from '../lib/
 
 interface Props {
   cue: SoundCue
+  isSample?: boolean
   cueNumber: number
   cueCount: number
   nextCue?: SoundCue
@@ -12,9 +13,16 @@ interface Props {
   onExport: () => void
 }
 
-export function RecordingPanel({ cue, cueNumber, cueCount, nextCue, onNextCue, onExport }: Props) {
+export function RecordingPanel({ cue, isSample, cueNumber, cueCount, nextCue, onNextCue, onExport }: Props) {
   const { state, dispatch, provider } = useApp()
   const recording = state.recordings.get(cue.id)
+  const [previewUrl, setPreviewUrl] = useState<string | null>(null)
+  useEffect(() => {
+    if (!isSample || !recording) return
+    const url = URL.createObjectURL(recording.blob)
+    setPreviewUrl(url)
+    return () => URL.revokeObjectURL(url)
+  }, [isSample, recording])
   const [isRecording, setIsRecording] = useState(false)
   const [recordingTime, setRecordingTime] = useState(0)
   const [isRegenerating, setIsRegenerating] = useState(false)
@@ -377,7 +385,13 @@ export function RecordingPanel({ cue, cueNumber, cueCount, nextCue, onNextCue, o
         )}
       </div>
 
-      {cue.source !== 'manual' && <details className="cue-evidence">
+      {isSample && previewUrl && (
+        <div className="sample-track">
+          <div className="section-label">Human-recorded excerpt from the submitted WAV</div>
+          <audio className="audio-player" controls src={previewUrl} />
+        </div>
+      )}
+      {!isSample && cue.source !== 'manual' && <details className="cue-evidence">
         <summary>Visual evidence and timing</summary>
         <p className="cue-rationale">{cue.rationale}</p>
         {evidenceFrames.length > 0 && (
@@ -392,7 +406,7 @@ export function RecordingPanel({ cue, cueNumber, cueCount, nextCue, onNextCue, o
         )}
       </details>}
 
-      <div className="technique-actions">
+      {!isSample && <div className="technique-actions">
         {/* Previous technique comparison */}
         {prevTech && (
           <details className="prev-technique">
@@ -424,7 +438,7 @@ export function RecordingPanel({ cue, cueNumber, cueCount, nextCue, onNextCue, o
         >
           {isRegenerating ? '…Regenerating' : '↺ Try another technique'}
         </button>
-      </div>
+      </div>}
 
       <input
         ref={fileInputRef}

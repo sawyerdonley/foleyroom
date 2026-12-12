@@ -1,0 +1,57 @@
+[
+  {
+    "cue": {
+      "id": "cue-1",
+      "description": "Crumple paper on wood table",
+      "duration": 1.5,
+      "timestamp": 10.425,
+      "category": "movement",
+      "materials": [
+        "newspaper",
+        "wood block"
+      ],
+      "instructions": "Hold a sheet of lined paper near a built-in phone mic and crumple it firmly.",
+      "evidenceFrameIds": [],
+      "rationale": ""
+    },
+    "asset": "cue-1.wav",
+    "position": 8.25,
+    "onset": 1.0
+  },
+  {
+    "cue": {
+      "id": "cue-2",
+      "description": "Drop coins onto wood surface",
+      "duration": 1.2,
+      "timestamp": 19.953,
+      "category": "impact",
+      "materials": [
+        "coins",
+        "wood block"
+      ],
+      "instructions": "Put the phone on a table with the mic facing up. Drop a small handful of coins onto a wood surface from about 20 cm.",
+      "evidenceFrameIds": [],
+      "rationale": ""
+    },
+    "asset": "cue-2.wav",
+    "position": 15,
+    "onset": 1.5
+  },
+  {
+    "cue": {
+      "id": "manual-35be0887-7519-4f40-bcf7-787bd2da72ed",
+      "description": "Coffee Mug",
+      "duration": 0.5,
+      "timestamp": 4,
+      "category": "other",
+      "materials": [],
+      "instructions": "",
+      "evidenceFrameIds": [],
+      "rationale": "",
+      "source": "manual"
+    },
+    "asset": "cue-3.wav",
+    "position": 3.89,
+    "onset": 3.89
+  }
+]

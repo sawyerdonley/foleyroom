@@ -154,6 +154,7 @@ export function AppProvider({ children }: { children: ReactNode }) {
   const provider = useMemo(() => createServerProvider(), [])
 
   useEffect(() => {
+    if (new URLSearchParams(window.location.search).get('demo') === '1') return
     const controller = new AbortController()
     fetch('/api/health', { signal: controller.signal })
       .then((response) => response.ok ? response.json() : null)

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Nondestructive mixer verification</title>
+<button id="run">Run audio verification</button>
+<pre id="report"></pre>
+<script type="module">
+import { encodeWav, renderMix } from '/src/lib/mixer.ts'
+const sr = 44100
+document.querySelector('#run').onclick = async () => {
+  const report = document.querySelector('#report')
+  try {
+    const ctx = new OfflineAudioContext(1, sr, sr)
+    const buffer = ctx.createBuffer(1, sr / 2, sr)
+    buffer.getChannelData(0)[4410] = 0.5
+    const cue = { id: 'impulse', timestamp: 0.4 }
+    const audio = { blob: encodeWav(buffer), onset: 0.1, trimStart: 0, volume: 0.5 }
+    async function run(overrides, offset) {
+      const result = await renderMix([cue], new Map([[cue.id, { ...audio, ...overrides }]]),
+        new Map(offset === undefined ? [] : [[cue.id, { offset }]]), 1)
+      const view = new DataView(await result.blob.arrayBuffer())
+      let sample = 0, peak = 0
+      for (let i = 0; i < sr; i++) {
+        const amplitude = Math.abs(view.getInt16(44 + 2*i, true))
+        if (amplitude > peak) { peak = amplitude; sample = i }
+      }
+      return { sample, peak, duration: result.duration, format: String.fromCharCode(...new Uint8Array(view.buffer,0,4)), channels: view.getUint16(22, true), rate: view.getUint32(24,true) }
+    }
+    const baseline = await run({})
+    const moved = await run({}, 0.6)
+    const trim = await run({ trimStart: 0.05 })
+    const saturated = await run({volume:3})
+    if (baseline.sample !== 17640 || moved.sample !== 26460 || baseline.peak !== 8191 ||
+        baseline.duration !== 1 || baseline.format !== 'RIFF' || baseline.channels !== 1 ||
+        baseline.rate !== sr || trim.sample !== 19845 || saturated.peak !== 32767) throw new Error('Unexpected archived-snapshot behavior')
+    report.textContent = JSON.stringify({ baseline, moved, trim, saturated, trimDefect: 'A 50 ms trim shifts the impulse by +2205 samples instead of cropping the source.' }, null, 2)
+  } catch (error) { report.textContent = error.message }
+}
+</script>
+</html>
