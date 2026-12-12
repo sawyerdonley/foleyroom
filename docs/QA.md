@@ -11,7 +11,7 @@
 
 - Browser reproduced sample load, Silent Preview, Foley Mix, cue selection and individual excerpt controls, timeline drag from 3.89 to 4.26 s, mix re-render and WAV/JSON downloads.
 - The replay uses the submitted WAV cut into contiguous excerpt regions at 0, 7.25 and 13.5 s and placed using the exported offsets. This preserves the human-made audio, but these files are excerpts from the mix, not the original isolated raw takes. The original exported WAV is downloadable separately.
-- Production directory can be served without an API server. Public deployment and signed-out remote accessibility checks require owner approval and a hosting destination.
+- Production directory can be served without an API server. The verified public deployment is recorded below.
 - Known constraints include 30 s of analyzed video, browser-specific media decode and microphone permissions, approximate cue times, in-memory projects, mono PCM export and provider availability for fresh AI analysis. The static sample avoids live provider cost.
 
 ## Security boundaries
@@ -20,4 +20,10 @@ The archived backend has schema validation, cap, retries and timeouts. It has br
 
 ## Pages build smoke test
 
-The dedicated static build was exercised at `/foleyroom/` in the in-app Chromium browser with only a static server on that origin. On the plain route the sample opened, both playback modes advanced the 960 px video, and the seek control reached 20.9 s and returned to 0 s. Both export controls downloaded files. The WAV decoded as 20.900 s, mono 16-bit PCM, 44.1 kHz, with full-scale peaks. The JSON parsed and contained the three recorded cues. There were no browser warnings or errors captured on that run. This is local verification; the signed-out HTTPS check follows deployment.
+The dedicated static build was exercised at `/foleyroom/` in the in-app Chromium browser with only a static server on that origin. On the plain route the sample opened, both playback modes advanced the 960 px video, and the seek control reached 20.9 s and returned to 0 s. Both export controls downloaded files. The WAV decoded as 20.900 s, mono 16-bit PCM, 44.1 kHz, with full-scale peaks. The JSON parsed and contained the three recorded cues. There were no browser warnings or errors captured on that run. These checks were repeated on the deployed site.
+
+## Public deployment verification
+
+On December 12, 2026 the signed-out Chromium browser opened the public source repository and the HTTPS replay. On the deployed site Silent Preview and Foley Mix both advanced the video, and seeking reached 20.90 s and returned to 0.00 s. Dragging the manual mug cue moved it from 3.89 s to 4.59 s. The downloaded JSON contained three recorded cues and the updated time. The downloaded WAV decoded as a non-silent 20.900 s, mono 16-bit PCM file at 44.1 kHz. Browser console checks captured no errors or warnings. The browser's system-audio loopback was unavailable, so the deployed playback check relied on playback state and the decoded export. The local sample-placement audit is documented above.
+
+[Public replay](https://sawyerdonley.github.io/foleyroom/) · [One-page brief](https://sawyerdonley.github.io/foleyroom/technical-brief.pdf)
